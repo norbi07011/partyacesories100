@@ -6,6 +6,7 @@ import { Home } from './pages/Home';
 import { Keukens } from './pages/Keukens';
 import { Kasten } from './pages/Kasten';
 import { Oplossingen } from './pages/Oplossingen';
+import { Systemen } from './pages/Systemen';
 import { Pakketten } from './pages/Pakketten';
 import { Werkwijze } from './pages/Werkwijze';
 import { Offerte } from './pages/Offerte';
@@ -26,6 +27,7 @@ export function App() {
           <Route path="/keukens" element={<Keukens />} />
           <Route path="/kasten" element={<Kasten />} />
           <Route path="/oplossingen" element={<Oplossingen />} />
+          <Route path="/systemen" element={<Systemen />} />
           <Route path="/pakketten" element={<Pakketten />} />
           <Route path="/werkwijze" element={<Werkwijze />} />
           <Route path="/offerte" element={<Offerte />} />

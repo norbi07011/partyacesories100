@@ -7,6 +7,7 @@ import { Visual } from '../components/visuals';
 import { PackageCards } from '../components/Packages';
 import { SolutionCard } from '../components/SolutionCard';
 import { featuredSolutions } from '../content/solutions';
+import { makers, newSystems, systems } from '../content/systems';
 import { ProcessRow } from '../components/Process';
 import { Reveal } from '../fx/Reveal';
 
@@ -129,6 +130,38 @@ function Solutions() {
   );
 }
 
+function SystemsTeaser() {
+  const { t } = useI18n();
+  const s = t.systems.home;
+  const fresh = newSystems().slice(0, 8);
+  return (
+    <Section>
+      <SectionHead
+        eyebrow={s.eyebrow}
+        title={s.title}
+        lead={s.lead}
+        aside={<TextLink to="/systemen">{s.more}</TextLink>}
+      />
+      <Reveal stagger={0.05} className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-6 gap-y-8">
+        {makers().map((maker) => (
+          <p key={maker} className="border-t border-amber-200/20 pt-4 text-[15px] text-white/70">
+            {maker}
+          </p>
+        ))}
+      </Reveal>
+      <Reveal className="mt-14 flex flex-wrap items-baseline gap-x-3 gap-y-3">
+        <span className="hm-eyebrow mr-2">{t.systems.newBadge}</span>
+        {fresh.map((system) => (
+          <span key={`${system.maker}-${system.model}`} className="border border-amber-200/20 px-2.5 py-1 text-xs text-white/70">
+            <span className="text-amber-200/90">{system.maker}</span> {system.model}
+          </span>
+        ))}
+        <span className="text-xs text-white/40">+{systems.length - fresh.length}</span>
+      </Reveal>
+    </Section>
+  );
+}
+
 function Materials() {
   const { t } = useI18n();
   const m = t.home.materials;
@@ -191,6 +224,7 @@ export function Home() {
       <Pillars />
       <Work />
       <Solutions />
+      <SystemsTeaser />
       <Materials />
       <Process />
       <Packages />

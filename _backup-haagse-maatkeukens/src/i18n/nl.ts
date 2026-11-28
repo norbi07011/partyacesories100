@@ -9,6 +9,11 @@
  */
 export const nl = {
   meta: {
+    systemen: {
+      title: 'Systemen en beslag die wij toepassen — Haagse Maatkeukens',
+      description:
+        'Alle laden-, hoek-, lift- en uittreksystemen die wij in onze keukens en kasten verwerken, met maten, draagvermogen en fabrikant.',
+    },
     oplossingen: {
       title: 'Slimme oplossingen voor keukenkasten — Haagse Maatkeukens',
       description:
@@ -86,6 +91,7 @@ export const nl = {
   },
 
   nav: {
+    systemen: 'Systemen',
     oplossingen: 'Oplossingen',
     home: 'Home',
     keukens: 'Keukens',
@@ -758,6 +764,49 @@ export const nl = {
         text: 'Koelkast, vriezer of vaatwasser krijgt hetzelfde front als de kasten ernaast. De keuken blijft één doorlopend vlak.',
         alt: 'Schema: hoge kast met een apparaat achter een opengedraaid front',
       },
+    },
+  },
+
+  systems: {
+    hero: {
+      eyebrow: 'Systemen & beslag',
+      title: 'Het beslag waar een keuken *op draait*.',
+      lead: 'Dit is de volledige lijst van systemen die wij verwerken, van hoekbeslag tot liften, lade-indelingen en inductie onder de steen. Per systeem staan de fabrikant, de maten en het draagvermogen die de fabrikant opgeeft.',
+    },
+    filterMaker: 'Fabrikant',
+    filterZone: 'Plek in de keuken',
+    all: 'Alles',
+    count: '{count} systemen',
+    newBadge: 'nieuw 2025/26',
+    link: 'Fabrikantpagina',
+    empty: 'Geen systemen met deze combinatie.',
+    note: 'De maten en gewichten komen uit opgaven van de fabrikanten en zijn hier samengevat; de fabrikantpagina is leidend. Merknamen zijn eigendom van hun fabrikanten en staan hier om het beslag te benoemen. Welk systeem in uw keuken komt, bespreken we bij het inmeten en staat in de offerte.',
+    home: {
+      eyebrow: 'Systemen & beslag',
+      title: 'Negenentachtig systemen, *één keuken*.',
+      lead: 'Van hoekbeslag en liften tot lade-indelingen en inductie onder de steen. Wij werken met het beslag van Blum, Hettich, Kesseböhmer, Vauth-Sagel, Grass, Häfele en Salice.',
+      more: 'Bekijk alle systemen',
+    },
+    spec: {
+      load: 'Draagvermogen',
+      cabinet: 'Kastbreedte',
+      door: 'Deur',
+      height: 'Hoogte',
+      depth: 'Diepte',
+      length: 'Lengte',
+      width: 'Breedte',
+      travel: 'Slag',
+      thickness: 'Dikte',
+      capacity: 'Inhoud',
+      power: 'Vermogen',
+      voltage: 'Spanning',
+      diameter: 'Diameter',
+      time: 'Tijd',
+      speed: 'Snelheid',
+      airflow: 'Luchtdebiet',
+      rating: 'Beschermklasse',
+      glass: 'Glas',
+      gap: 'Spleet',
     },
   },
 

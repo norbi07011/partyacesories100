@@ -3,6 +3,11 @@ import type { Dictionary } from './nl';
 /** ENGLISH. Same keys as nl.ts (enforced by TypeScript). */
 export const en: Dictionary = {
   meta: {
+    systemen: {
+      title: 'Systems and hardware we fit — Haagse Maatkeukens',
+      description:
+        'Every drawer, corner, lift and pull-out system we fit in our kitchens and cabinets, with sizes, load ratings and manufacturer.',
+    },
     oplossingen: {
       title: 'Smart kitchen storage solutions — Haagse Maatkeukens',
       description:
@@ -80,6 +85,7 @@ export const en: Dictionary = {
   },
 
   nav: {
+    systemen: 'Systems',
     oplossingen: 'Solutions',
     home: 'Home',
     keukens: 'Kitchens',
@@ -752,6 +758,49 @@ export const en: Dictionary = {
         text: 'Fridge, freezer or dishwasher gets the same front as the cabinets beside it. The kitchen stays one continuous surface.',
         alt: 'Diagram: tall unit with an appliance behind an opened front',
       },
+    },
+  },
+
+  systems: {
+    hero: {
+      eyebrow: 'Systems & hardware',
+      title: 'The hardware a kitchen *runs on*.',
+      lead: 'This is the full list of systems we fit, from corner hardware and lifts to drawer organisers and induction under stone. Each one shows the maker, the sizes and the load rating the maker states.',
+    },
+    filterMaker: 'Manufacturer',
+    filterZone: 'Place in the kitchen',
+    all: 'All',
+    count: '{count} systems',
+    newBadge: 'new 2025/26',
+    link: 'Manufacturer page',
+    empty: 'No systems for this combination.',
+    note: 'Sizes and weights come from the makers’ own figures and are summarised here; the manufacturer page governs. Brand names belong to their makers and appear here to identify the hardware. Which system goes into your kitchen is agreed at the measuring visit and written into the quote.',
+    home: {
+      eyebrow: 'Systems & hardware',
+      title: 'Eighty-nine systems, *one kitchen*.',
+      lead: 'From corner hardware and lifts to drawer organisers and induction under stone. We work with hardware from Blum, Hettich, Kesseböhmer, Vauth-Sagel, Grass, Häfele and Salice.',
+      more: 'See all systems',
+    },
+    spec: {
+      load: 'Load',
+      cabinet: 'Cabinet width',
+      door: 'Door',
+      height: 'Height',
+      depth: 'Depth',
+      length: 'Length',
+      width: 'Width',
+      travel: 'Travel',
+      thickness: 'Thickness',
+      capacity: 'Capacity',
+      power: 'Power',
+      voltage: 'Voltage',
+      diameter: 'Diameter',
+      time: 'Time',
+      speed: 'Speed',
+      airflow: 'Airflow',
+      rating: 'Protection',
+      glass: 'Glass',
+      gap: 'Gap',
     },
   },
 

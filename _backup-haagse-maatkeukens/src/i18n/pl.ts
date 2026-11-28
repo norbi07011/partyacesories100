@@ -3,6 +3,11 @@ import type { Dictionary } from './nl';
 /** POLSKI. Te same klucze co nl.ts (pilnuje tego TypeScript). */
 export const pl: Dictionary = {
   meta: {
+    systemen: {
+      title: 'Systemy i okucia, które stosujemy — Haagse Maatkeukens',
+      description:
+        'Wszystkie systemy szuflad, narożników, podnośników i cargo, które montujemy w kuchniach i szafach, z wymiarami, udźwigiem i producentem.',
+    },
     oplossingen: {
       title: 'Nowoczesne rozwiązania do szafek kuchennych — Haagse Maatkeukens',
       description:
@@ -80,6 +85,7 @@ export const pl: Dictionary = {
   },
 
   nav: {
+    systemen: 'Systemy',
     oplossingen: 'Rozwiązania',
     home: 'Start',
     keukens: 'Kuchnie',
@@ -752,6 +758,49 @@ export const pl: Dictionary = {
         text: 'Lodówka, zamrażarka albo zmywarka dostaje ten sam front co sąsiednie szafki. Kuchnia zostaje jedną ciągłą płaszczyzną.',
         alt: 'Schemat: wysoka szafka ze sprzętem za otwartym frontem',
       },
+    },
+  },
+
+  systems: {
+    hero: {
+      eyebrow: 'Systemy i okucia',
+      title: 'Okucia, na których *stoi kuchnia*.',
+      lead: 'To pełna lista systemów, które montujemy: od okucią narożnych, przez podnośniki i organizację szuflad, po indukcję pod kamieniem. Przy każdym producent, wymiary i udźwig podawane przez producenta.',
+    },
+    filterMaker: 'Producent',
+    filterZone: 'Miejsce w kuchni',
+    all: 'Wszystko',
+    count: 'Systemy: {count}',
+    newBadge: 'nowość 2025/26',
+    link: 'Strona producenta',
+    empty: 'Brak systemów dla tego zestawienia.',
+    note: 'Wymiary i ciężary pochodzą z danych producentów i są tu streszczone; wiążąca jest strona producenta. Nazwy marek należą do ich właścicieli i służą nazwaniu okucią. Jaki system trafi do Twojej kuchni, ustalamy przy pomiarze i zapisujemy w wycenie.',
+    home: {
+      eyebrow: 'Systemy i okucia',
+      title: 'Osiemdziesiąt dziewięć systemów, *jedna kuchnia*.',
+      lead: 'Od okucią narożnych i podnośników po organizację szuflad i indukcję pod kamieniem. Pracujemy na okuciach Blum, Hettich, Kesseböhmer, Vauth-Sagel, Grass, Häfele i Salice.',
+      more: 'Zobacz wszystkie systemy',
+    },
+    spec: {
+      load: 'Udźwig',
+      cabinet: 'Szerokość szafki',
+      door: 'Drzwi',
+      height: 'Wysokość',
+      depth: 'Głębokość',
+      length: 'Długość',
+      width: 'Szerokość',
+      travel: 'Skok',
+      thickness: 'Grubość',
+      capacity: 'Pojemność',
+      power: 'Moc',
+      voltage: 'Napięcie',
+      diameter: 'Średnica',
+      time: 'Czas',
+      speed: 'Prędkość',
+      airflow: 'Wydajność',
+      rating: 'Klasa ochrony',
+      glass: 'Szkło',
+      gap: 'Szczelina',
     },
   },
 
