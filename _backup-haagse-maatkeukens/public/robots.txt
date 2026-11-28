@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /privacy
+Disallow: /algemene-voorwaarden
+
+# TODO: vervang example.com door de echte domeinnaam (zie src/content/company.ts)
+Sitemap: https://www.example.com/sitemap.xml
