@@ -5,6 +5,7 @@ import { PageTransitions, ScrollProgress, SmoothScroll } from './fx/Engine';
 import { Home } from './pages/Home';
 import { Keukens } from './pages/Keukens';
 import { Kasten } from './pages/Kasten';
+import { Oplossingen } from './pages/Oplossingen';
 import { Pakketten } from './pages/Pakketten';
 import { Werkwijze } from './pages/Werkwijze';
 import { Offerte } from './pages/Offerte';
@@ -24,6 +25,7 @@ export function App() {
           <Route path="/" element={<Home />} />
           <Route path="/keukens" element={<Keukens />} />
           <Route path="/kasten" element={<Kasten />} />
+          <Route path="/oplossingen" element={<Oplossingen />} />
           <Route path="/pakketten" element={<Pakketten />} />
           <Route path="/werkwijze" element={<Werkwijze />} />
           <Route path="/offerte" element={<Offerte />} />

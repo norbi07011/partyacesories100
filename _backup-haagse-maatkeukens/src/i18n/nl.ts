@@ -9,6 +9,11 @@
  */
 export const nl = {
   meta: {
+    oplossingen: {
+      title: 'Slimme oplossingen voor keukenkasten — Haagse Maatkeukens',
+      description:
+        'Uitzwenkbare hoekkasten, apothekerskasten, kastliften, lades in de plint, greeploze fronten en meer. Het beslag waarmee wij verborgen opbergruimte maken.',
+    },
     home: {
       title: 'Haagse Maatkeukens — keukens en kasten op maat in Den Haag',
       description:
@@ -81,6 +86,7 @@ export const nl = {
   },
 
   nav: {
+    oplossingen: 'Oplossingen',
     home: 'Home',
     keukens: 'Keukens',
     kasten: 'Kasten',
@@ -583,6 +589,116 @@ export const nl = {
         a: 'Nee. Het zijn indicatieve vanaf-prijzen per strekkende meter. Uw ruimte, indeling en materiaalkeuze bepalen de uiteindelijke prijs. Die ontvangt u in een offerte, na het inmeten.',
       },
     ],
+  },
+
+  solutions: {
+    hero: {
+      eyebrow: 'Slimme oplossingen',
+      title: 'Ruimte die u *niet ziet*, maar wel gebruikt.',
+      lead: 'Een moderne keuken wint het niet met meer kastjes, maar met beslag dat de ruimte bruikbaar maakt: hoeken die naar buiten zwenken, rekken die naar beneden komen, lades in de plint. Hieronder staat wat wij toepassen.',
+    },
+    filter: 'Filter op plek in de keuken',
+    hardware: 'Beslag',
+    brandNote: 'Merknamen staan hier alleen om het beslag te benoemen en zijn eigendom van hun fabrikanten. Welk merk in uw keuken komt, bespreken we bij het inmeten en staat in de offerte.',
+    empty: 'Voor deze plek staat nog niets in de catalogus.',
+    count: '{count} oplossingen',
+    home: {
+      eyebrow: 'Slimme oplossingen',
+      title: 'Verborgen ruimte, *slim beslag*.',
+      lead: 'Hoeken die naar buiten zwenken, rekken die naar beneden komen, lades in de plint. Dit is waar wij ons op richten.',
+      more: 'Bekijk alle oplossingen',
+    },
+    zones: {
+      all: 'Alles',
+      onder: 'Onderkasten',
+      hoog: 'Hoge kasten',
+      boven: 'Bovenkasten',
+      lade: 'Lades',
+      front: 'Fronten',
+      werkblad: 'Werkblad & eiland',
+    },
+    items: {
+      hoekkastUitzwenk: {
+        name: 'Uitzwenkbare hoekkast',
+        text: 'De dode hoek wordt een lade. De manden zwenken naar buiten en schuiven naar u toe, zodat u ook achterin alles kunt pakken.',
+        alt: 'Schema: hoekkast waarvan de manden naar buiten zwenken en naar voren schuiven',
+      },
+      hoekkastCarrousel: {
+        name: 'Draaiplateau in de hoek',
+        text: 'Twee nierplateaus draaien met de deur mee naar buiten. Rustig in gebruik en geschikt voor zware pannen.',
+        alt: 'Schema: hoekkast met twee draaiende nierplateaus',
+      },
+      apothekerskast: {
+        name: 'Apothekerskast',
+        text: 'Een smalle hoge lade die in zijn geheel naar buiten komt. U ziet de hele voorraad in één keer, van voor tot achter.',
+        alt: 'Schema: hoge kast met een smalle uittrekbare voorraadlade',
+      },
+      ladenToren: {
+        name: 'Ladenkast tot aan het blad',
+        text: 'Hoge lades in plaats van deuren met planken. Alles komt naar u toe; niets verdwijnt achterin.',
+        alt: 'Schema: onderkast met drie lades, de middelste open',
+      },
+      kastlift: {
+        name: 'Kastlift in de bovenkast',
+        text: 'Het rek komt naar beneden en naar voren. De bovenste plank wordt bruikbaar zonder opstapje.',
+        alt: 'Schema: bovenkast waarvan het rek omlaag en naar voren komt',
+      },
+      klepDeur: {
+        name: 'Klep die omhoog blijft staan',
+        text: 'De deur gaat omhoog en blijft hangen waar u hem loslaat. Niemand stoot zijn hoofd tegen een openstaande deur.',
+        alt: 'Schema: bovenkast met een klep die omhoog openklapt',
+      },
+      vouwklep: {
+        name: 'Vouwklep',
+        text: 'Een hoge klep vouwt in tweeën en neemt zo maar de halve hoogte in beslag. Handig onder een laag plafond of een schuin dak.',
+        alt: 'Schema: bovenkast met een klep die in tweeën vouwt',
+      },
+      rolluikkast: {
+        name: 'Rolluikkast voor apparatuur',
+        text: 'Koffiemachine, broodrooster en snoeren achter een rolluik. Open laten staan mag; dicht is het werkblad weer leeg.',
+        alt: 'Schema: kast met een rolluik waarachter apparatuur staat',
+      },
+      binnenlade: {
+        name: 'Lade achter het front',
+        text: 'Een tweede lade achter de voorste, of een ondiepe lade boven een diepe. Ruimte die anders leeg blijft.',
+        alt: 'Schema: lade met daarin een tweede, kleinere lade',
+      },
+      ladeIndeling: {
+        name: 'Indeling in de lade',
+        text: 'Vakverdelers voor bestek, messen, kruiden en pannen. Alles heeft een plek, dus niets schuift door elkaar.',
+        alt: 'Schema: bovenaanzicht van een lade met vakverdelers',
+      },
+      plintlade: {
+        name: 'Lade in de plint',
+        text: 'De ruimte onder de onderkasten, normaal verloren, wordt een platte lade voor bakplaten of schoonmaakspullen.',
+        alt: 'Schema: onderkast met een platte lade in de plint',
+      },
+      afvalscheiding: {
+        name: 'Afvalscheiding in de kast',
+        text: 'Twee tot vijf bakken op een uittrekbeugel, achter één front. Geen losse emmers meer in de keuken.',
+        alt: 'Schema: onderkast met twee afvalbakken op een uittrekbeugel',
+      },
+      spoelkast: {
+        name: 'Uittrekbak om de sifon',
+        text: 'Een uittrekbak die om de afvoer heen is uitgespaard, zodat ook de spoelkast echte opbergruimte wordt.',
+        alt: 'Schema: spoelkast met uittrekbakken rondom de afvoer',
+      },
+      greeploos: {
+        name: 'Greeploze fronten',
+        text: 'Een profiel in plaats van grepen, of een front dat opengaat als u het aantikt. Een strak vlak zonder uitstekende delen.',
+        alt: 'Schema: doorsnede van een greeploos front met profiel onder het werkblad',
+      },
+      wegschuifDeuren: {
+        name: 'Deuren die in de kast verdwijnen',
+        text: 'De deuren openen en schuiven daarna opzij de kast in. Open als u de keuken of werkplek gebruikt, dicht als u klaar bent.',
+        alt: 'Schema: kast waarvan de deuren opzij in de kast schuiven',
+      },
+      stopcontactWerkblad: {
+        name: 'Stopcontact uit het werkblad',
+        text: 'Een blok dat uit het blad omhoogkomt als u het nodig heeft en daarna weer verdwijnt. Geen vaste contactdoos in het zicht.',
+        alt: 'Schema: werkblad met een stopcontact dat omhoogkomt',
+      },
+    },
   },
 
   cta: {

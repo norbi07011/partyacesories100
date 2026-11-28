@@ -5,6 +5,8 @@ import { useSeo } from '../components/Seo';
 import { Button, ClosingCta, FaqList, MaterialGrid, Section, SectionHead, TextLink, Title } from '../components/ui';
 import { Visual } from '../components/visuals';
 import { PackageCards } from '../components/Packages';
+import { SolutionCard } from '../components/SolutionCard';
+import { featuredSolutions } from '../content/solutions';
 import { ProcessRow } from '../components/Process';
 import { Reveal } from '../fx/Reveal';
 
@@ -105,6 +107,28 @@ function Work() {
   );
 }
 
+function Solutions() {
+  const { t } = useI18n();
+  const s = t.solutions.home;
+  const items = featuredSolutions();
+  if (items.length === 0) return null;
+  return (
+    <Section>
+      <SectionHead
+        eyebrow={s.eyebrow}
+        title={s.title}
+        lead={s.lead}
+        aside={<TextLink to="/oplossingen">{s.more}</TextLink>}
+      />
+      <Reveal stagger={0.08} className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 lg:gap-7">
+        {items.map((solution) => (
+          <SolutionCard key={solution.id} solution={solution} />
+        ))}
+      </Reveal>
+    </Section>
+  );
+}
+
 function Materials() {
   const { t } = useI18n();
   const m = t.home.materials;
@@ -166,6 +190,7 @@ export function Home() {
       <Hero />
       <Pillars />
       <Work />
+      <Solutions />
       <Materials />
       <Process />
       <Packages />

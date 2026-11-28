@@ -3,6 +3,11 @@ import type { Dictionary } from './nl';
 /** POLSKI. Te same klucze co nl.ts (pilnuje tego TypeScript). */
 export const pl: Dictionary = {
   meta: {
+    oplossingen: {
+      title: 'Nowoczesne rozwiązania do szafek kuchennych — Haagse Maatkeukens',
+      description:
+        'Narożniki wysuwane, cargo, windy do szafek górnych, szuflady w cokole, fronty bezuchwytowe i więcej. Okucia, z których robimy ukrytą przestrzeń.',
+    },
     home: {
       title: 'Haagse Maatkeukens — kuchnie i szafy na wymiar w Hadze',
       description:
@@ -75,6 +80,7 @@ export const pl: Dictionary = {
   },
 
   nav: {
+    oplossingen: 'Rozwiązania',
     home: 'Start',
     keukens: 'Kuchnie',
     kasten: 'Szafy',
@@ -577,6 +583,116 @@ export const pl: Dictionary = {
         a: 'Nie. To orientacyjne ceny „od” za metr bieżący. O ostatecznej cenie decydują pomieszczenie, układ i wybór materiałów. Podajemy ją w wycenie, po pomiarze.',
       },
     ],
+  },
+
+  solutions: {
+    hero: {
+      eyebrow: 'Nowoczesne rozwiązania',
+      title: 'Przestrzeń, której *nie widać*, a z której korzystasz.',
+      lead: 'Nowoczesna kuchnia wygrywa nie liczbą szafek, lecz okuciami, które czynią przestrzeń użyteczną: narożniki wyjeżdżające na zewnątrz, kosze zjeżdżające w dół, szuflady w cokole. Poniżej to, co stosujemy.',
+    },
+    filter: 'Filtruj według miejsca w kuchni',
+    hardware: 'Okucia',
+    brandNote: 'Nazwy marek służą tu tylko nazwaniu okuć i należą do ich producentów. Jakie okucia trafią do Twojej kuchni, ustalamy przy pomiarze i zapisujemy w wycenie.',
+    empty: 'Dla tego miejsca nie ma jeszcze nic w katalogu.',
+    count: 'Rozwiązania: {count}',
+    home: {
+      eyebrow: 'Nowoczesne rozwiązania',
+      title: 'Ukryta przestrzeń, *mądre okucia*.',
+      lead: 'Narożniki wyjeżdżające na zewnątrz, kosze zjeżdżające w dół, szuflady w cokole. Na tym się skupiamy.',
+      more: 'Zobacz wszystkie rozwiązania',
+    },
+    zones: {
+      all: 'Wszystko',
+      onder: 'Szafki dolne',
+      hoog: 'Słupki',
+      boven: 'Szafki górne',
+      lade: 'Szuflady',
+      front: 'Fronty',
+      werkblad: 'Blat i wyspa',
+    },
+    items: {
+      hoekkastUitzwenk: {
+        name: 'Narożnik wysuwany',
+        text: 'Martwy róg zamienia się w szufladę. Kosze wychylają się na zewnątrz i wyjeżdżają do Ciebie, więc sięgasz też po to, co stoi z tyłu.',
+        alt: 'Schemat: szafka narożna, z której kosze wychylają się na zewnątrz',
+      },
+      hoekkastCarrousel: {
+        name: 'Karuzela narożna',
+        text: 'Dwa nerkowe blaty obracają się razem z drzwiami. Spokojna w użyciu i udźwignie ciężkie garnki.',
+        alt: 'Schemat: szafka narożna z dwoma obrotowymi półkami nerkowymi',
+      },
+      apothekerskast: {
+        name: 'Cargo w słupku',
+        text: 'Wąska, wysoka szuflada wyjeżdża w całości. Widzisz cały zapas naraz, od przodu do tyłu.',
+        alt: 'Schemat: wysoka szafka z wąskim wysuwanym cargo',
+      },
+      ladenToren: {
+        name: 'Słupek z szufladami',
+        text: 'Wysokie szuflady zamiast drzwi z półkami. Wszystko wyjeżdża do Ciebie, nic nie ginie z tyłu.',
+        alt: 'Schemat: szafka z trzema szufladami, środkowa wysunięta',
+      },
+      kastlift: {
+        name: 'Winda w szafce górnej',
+        text: 'Półka zjeżdża w dół i do przodu. Najwyższa półka staje się użyteczna bez stawania na krześle.',
+        alt: 'Schemat: szafka górna, z której kosz zjeżdża w dół i do przodu',
+      },
+      klepDeur: {
+        name: 'Podnośnik klapowy',
+        text: 'Front unosi się do góry i zatrzymuje tam, gdzie go puścisz. Nikt nie uderzy głową w otwarte drzwi.',
+        alt: 'Schemat: szafka górna z frontem unoszonym do góry',
+      },
+      vouwklep: {
+        name: 'Klapa łamana',
+        text: 'Wysoki front składa się na pół i zajmuje tylko połowę wysokości. Dobre pod niskim sufitem albo skosem.',
+        alt: 'Schemat: szafka górna z frontem składanym na pół',
+      },
+      rolluikkast: {
+        name: 'Szafka z roletą',
+        text: 'Ekspres, toster i kable chowają się za roletą. Można zostawić otwartą; po zamknięciu blat znów jest pusty.',
+        alt: 'Schemat: szafka z roletą, za którą stoi sprzęt',
+      },
+      binnenlade: {
+        name: 'Szuflada wewnętrzna',
+        text: 'Druga szuflada za pierwszą albo płytka nad głęboką. Przestrzeń, która inaczej stoi pusta.',
+        alt: 'Schemat: szuflada z drugą, mniejszą szufladą w środku',
+      },
+      ladeIndeling: {
+        name: 'Organizacja szuflady',
+        text: 'Przegródki na sztućce, noże, przyprawy i garnki. Każda rzecz ma miejsce, nic się nie przesuwa.',
+        alt: 'Schemat: widok z góry na szufladę z przegródkami',
+      },
+      plintlade: {
+        name: 'Szuflada w cokole',
+        text: 'Przestrzeń pod szafkami, zwykle stracona, staje się płaską szufladą na blachy albo środki czystości.',
+        alt: 'Schemat: szafka dolna z płaską szufladą w cokole',
+      },
+      afvalscheiding: {
+        name: 'Segregacja odpadów',
+        text: 'Od dwóch do pięciu pojemników na wysuwanym stelażu, za jednym frontem. Koniec z wiadrami stojącymi w kuchni.',
+        alt: 'Schemat: szafka dolna z dwoma pojemnikami na wysuwanym stelażu',
+      },
+      spoelkast: {
+        name: 'Szafka pod zlewem',
+        text: 'Wysuwane kosze wycięte wokół syfonu, dzięki czemu szafka pod zlewem też jest miejscem do przechowywania.',
+        alt: 'Schemat: szafka pod zlewem z koszami wokół syfonu',
+      },
+      greeploos: {
+        name: 'Fronty bezuchwytowe',
+        text: 'Profil zamiast uchwytów albo front, który otwiera się po naciśnięciu. Gładka płaszczyzna bez wystających elementów.',
+        alt: 'Schemat: przekrój frontu bezuchwytowego z profilem pod blatem',
+      },
+      wegschuifDeuren: {
+        name: 'Drzwi chowane w szafce',
+        text: 'Drzwi otwierają się, a potem wsuwają w bok szafki. Otwarte, gdy pracujesz; zamknięte, gdy skończysz.',
+        alt: 'Schemat: szafka, której drzwi wsuwają się w boki',
+      },
+      stopcontactWerkblad: {
+        name: 'Gniazdko w blacie',
+        text: 'Moduł wysuwa się z blatu, kiedy go potrzebujesz, i chowa z powrotem. Żadnego gniazdka na widoku.',
+        alt: 'Schemat: blat z wysuwanym gniazdkiem elektrycznym',
+      },
+    },
   },
 
   cta: {

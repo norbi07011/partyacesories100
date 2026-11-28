@@ -121,6 +121,7 @@ function Header() {
   const links = [
     { href: '/keukens', label: t.nav.keukens },
     { href: '/kasten', label: t.nav.kasten },
+    { href: '/oplossingen', label: t.nav.oplossingen },
     { href: '/pakketten', label: t.nav.pakketten },
     { href: '/werkwijze', label: t.nav.werkwijze },
     { href: '/faq', label: t.nav.faq },
@@ -246,6 +247,7 @@ function Footer() {
   const nav = [
     { href: '/keukens', label: t.nav.keukens },
     { href: '/kasten', label: t.nav.kasten },
+    { href: '/oplossingen', label: t.nav.oplossingen },
     { href: '/pakketten', label: t.nav.pakketten },
     { href: '/werkwijze', label: t.nav.werkwijze },
     { href: '/faq', label: t.nav.faq },

@@ -3,6 +3,11 @@ import type { Dictionary } from './nl';
 /** ENGLISH. Same keys as nl.ts (enforced by TypeScript). */
 export const en: Dictionary = {
   meta: {
+    oplossingen: {
+      title: 'Smart kitchen storage solutions — Haagse Maatkeukens',
+      description:
+        'Swing-out corner units, tall larder pull-outs, pull-down wall shelves, plinth drawers, handleless fronts and more: the hardware we use to create hidden storage.',
+    },
     home: {
       title: 'Haagse Maatkeukens — made-to-measure kitchens and cabinetry in The Hague',
       description:
@@ -75,6 +80,7 @@ export const en: Dictionary = {
   },
 
   nav: {
+    oplossingen: 'Solutions',
     home: 'Home',
     keukens: 'Kitchens',
     kasten: 'Cabinetry',
@@ -577,6 +583,116 @@ export const en: Dictionary = {
         a: 'No. They are indicative "from" prices per running metre. Your room, layout and choice of materials determine the final price. You receive it in a quote, after the measuring visit.',
       },
     ],
+  },
+
+  solutions: {
+    hero: {
+      eyebrow: 'Smart solutions',
+      title: 'Space you *do not see*, but do use.',
+      lead: 'A modern kitchen is not won with more cupboards but with hardware that makes the space usable: corners that swing out, racks that come down, drawers in the plinth. Here is what we fit.',
+    },
+    filter: 'Filter by place in the kitchen',
+    hardware: 'Hardware',
+    brandNote: 'Brand names appear here only to identify the hardware and belong to their makers. Which hardware goes into your kitchen is agreed at the measuring visit and written into the quote.',
+    empty: 'Nothing in the catalogue for this place yet.',
+    count: '{count} solutions',
+    home: {
+      eyebrow: 'Smart solutions',
+      title: 'Hidden space, *clever hardware*.',
+      lead: 'Corners that swing out, racks that come down, drawers in the plinth. This is what we focus on.',
+      more: 'See all solutions',
+    },
+    zones: {
+      all: 'All',
+      onder: 'Base units',
+      hoog: 'Tall units',
+      boven: 'Wall units',
+      lade: 'Drawers',
+      front: 'Fronts',
+      werkblad: 'Worktop & island',
+    },
+    items: {
+      hoekkastUitzwenk: {
+        name: 'Swing-out corner unit',
+        text: 'The dead corner becomes a drawer. The baskets swing out and slide towards you, so you can reach the back as easily as the front.',
+        alt: 'Diagram: corner cabinet whose baskets swing out and slide forward',
+      },
+      hoekkastCarrousel: {
+        name: 'Corner carousel',
+        text: 'Two kidney-shaped shelves swing out with the door. Calm to use and happy with heavy pans.',
+        alt: 'Diagram: corner cabinet with two swivelling kidney-shaped shelves',
+      },
+      apothekerskast: {
+        name: 'Tall larder pull-out',
+        text: 'A narrow full-height drawer that comes out in one piece. You see the whole larder at once, front to back.',
+        alt: 'Diagram: tall cabinet with a narrow pull-out larder unit',
+      },
+      ladenToren: {
+        name: 'Full-height drawer stack',
+        text: 'Deep drawers instead of doors with shelves. Everything comes to you; nothing disappears at the back.',
+        alt: 'Diagram: base unit with three drawers, the middle one open',
+      },
+      kastlift: {
+        name: 'Pull-down wall shelf',
+        text: 'The rack comes down and forward. The top shelf becomes usable without a step stool.',
+        alt: 'Diagram: wall unit whose rack lowers and moves forward',
+      },
+      klepDeur: {
+        name: 'Lift-up flap',
+        text: 'The front lifts and stays wherever you let go. Nobody walks into an open door.',
+        alt: 'Diagram: wall unit with a flap that lifts upwards',
+      },
+      vouwklep: {
+        name: 'Bi-fold flap',
+        text: 'A tall flap folds in two and takes up only half the height. Useful under a low ceiling or a sloping roof.',
+        alt: 'Diagram: wall unit with a flap that folds in two',
+      },
+      rolluikkast: {
+        name: 'Roller-shutter appliance cabinet',
+        text: 'Coffee machine, toaster and cables behind a shutter. Leave it open while you work; closed, the worktop is clear again.',
+        alt: 'Diagram: cabinet with a roller shutter hiding appliances',
+      },
+      binnenlade: {
+        name: 'Inner drawer',
+        text: 'A second drawer behind the front, or a shallow one above a deep one. Space that otherwise stays empty.',
+        alt: 'Diagram: drawer containing a second, smaller drawer',
+      },
+      ladeIndeling: {
+        name: 'Drawer organisers',
+        text: 'Dividers for cutlery, knives, spices and pans. Everything has a place, so nothing slides around.',
+        alt: 'Diagram: top view of a drawer with dividers',
+      },
+      plintlade: {
+        name: 'Plinth drawer',
+        text: 'The space under the base units, normally lost, becomes a flat drawer for baking trays or cleaning things.',
+        alt: 'Diagram: base unit with a flat drawer in the plinth',
+      },
+      afvalscheiding: {
+        name: 'Waste separation',
+        text: 'Two to five bins on a pull-out frame behind a single front. No more loose buckets in the kitchen.',
+        alt: 'Diagram: base unit with two waste bins on a pull-out frame',
+      },
+      spoelkast: {
+        name: 'Sink-cabinet pull-out',
+        text: 'A pull-out shaped around the trap, so the sink cabinet becomes real storage too.',
+        alt: 'Diagram: sink cabinet with pull-out trays around the waste trap',
+      },
+      greeploos: {
+        name: 'Handleless fronts',
+        text: 'A recessed profile instead of handles, or a front that opens when you press it. A flat face with nothing sticking out.',
+        alt: 'Diagram: cross-section of a handleless front with a profile under the worktop',
+      },
+      wegschuifDeuren: {
+        name: 'Pocket doors',
+        text: 'The doors open and then slide away into the sides. Open while you use the kitchen or desk, closed when you are done.',
+        alt: 'Diagram: cabinet whose doors slide away into its sides',
+      },
+      stopcontactWerkblad: {
+        name: 'Pop-up socket',
+        text: 'A block that rises out of the worktop when you need it and disappears again. No fixed socket on show.',
+        alt: 'Diagram: worktop with a socket rising out of it',
+      },
+    },
   },
 
   cta: {
