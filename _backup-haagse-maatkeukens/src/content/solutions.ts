@@ -219,6 +219,95 @@ export const solutions: readonly Solution[] = [
     ],
     status: 'available',
   },
+  {
+    id: 'smalleUittrek',
+    zone: 'onder',
+    diagram: 'narrowPullout',
+    hardware: [
+      { maker: 'Kesseböhmer', model: 'DISPENSA junior slim' },
+      { maker: 'GTV', model: 'MOVIX PRO' },
+      { maker: 'Rejs', model: 'Cargo mini' },
+      { maker: 'Blum', model: 'SPACE TWIN' },
+    ],
+    status: 'available',
+  },
+  {
+    id: 'hoekLade',
+    zone: 'onder',
+    diagram: 'cornerDrawer',
+    hardware: [],
+    status: 'available',
+  },
+  {
+    id: 'plintstofzuiger',
+    zone: 'onder',
+    diagram: 'plinthVacuum',
+    hardware: [],
+    status: 'available',
+  },
+  {
+    id: 'glasFront',
+    zone: 'boven',
+    diagram: 'glassFront',
+    hardware: [
+      { maker: 'Häfele', model: 'aluminium glasdeurprofiel' },
+    ],
+    status: 'available',
+  },
+  {
+    id: 'verlichting',
+    zone: 'front',
+    diagram: 'lighting',
+    hardware: [
+      { maker: 'Häfele', model: 'Loox 5' },
+    ],
+    status: 'available',
+  },
+  {
+    id: 'uittrekTafel',
+    zone: 'werkblad',
+    diagram: 'pullOutTable',
+    hardware: [
+      { maker: 'Häfele', model: 'LUNCH 505.73.946' },
+      { maker: 'Kesseböhmer', model: 'TopFlex' },
+    ],
+    status: 'available',
+  },
+  {
+    id: 'afzuigInWerkblad',
+    zone: 'werkblad',
+    diagram: 'downdraft',
+    hardware: [
+      { maker: 'BORA', model: 'Professional 3.0' },
+      { maker: 'BORA', model: 'Classic 2.0' },
+      { maker: 'Elica', model: 'NikolaTesla Fit' },
+    ],
+    status: 'available',
+  },
+  {
+    id: 'verstelbareHoogte',
+    zone: 'werkblad',
+    diagram: 'adjustableHeight',
+    hardware: [],
+    status: 'available',
+  },
+  {
+    id: 'draadloosLaden',
+    zone: 'werkblad',
+    diagram: 'wirelessCharging',
+    hardware: [
+      { maker: 'Naber', model: 'VersaCharger' },
+      { maker: 'SISO', model: 'Ø80' },
+    ],
+    status: 'available',
+  },
+  {
+    id: 'dunWerkblad',
+    zone: 'werkblad',
+    diagram: 'slimWorktop',
+    hardware: [],
+    status: 'available',
+  },
 ];
 
 export const visibleSolutions = (): readonly Solution[] => solutions.filter((s) => s.status === 'available');

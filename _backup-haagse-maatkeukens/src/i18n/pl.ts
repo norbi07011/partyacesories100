@@ -692,6 +692,56 @@ export const pl: Dictionary = {
         text: 'Moduł wysuwa się z blatu, kiedy go potrzebujesz, i chowa z powrotem. Żadnego gniazdka na widoku.',
         alt: 'Schemat: blat z wysuwanym gniazdkiem elektrycznym',
       },
+      smalleUittrek: {
+        name: 'Wąskie cargo',
+        text: 'Szafka 15–30 cm, która wyjeżdża w całości: na oliwę, butelki i przyprawy. Mieści się w resztówce, gdzie nic innego nie wejdzie.',
+        alt: 'Schemat: wąskie cargo obok zwykłej szafki dolnej',
+      },
+      hoekLade: {
+        name: 'Szuflady w narożniku',
+        text: 'Szuflady za skośnym frontem. Róg staje się dostępny bez karuzeli i bez schylania się.',
+        alt: 'Schemat: szafka narożna z szufladą za skośnym frontem',
+      },
+      verlichting: {
+        name: 'Oświetlenie w zabudowie',
+        text: 'Światło pod szafkami górnymi, w szufladach i w cokole. Blat jest dobrze oświetlony, a kuchnia wieczorem ma spokojną poświatę.',
+        alt: 'Schemat: kuchnia z oświetleniem pod szafką górną, w szufladzie i w cokole',
+      },
+      glasFront: {
+        name: 'Front szklany w ramie aluminiowej',
+        text: 'Wąski profil aluminiowy ze szkłem. Lżejszy niż pełna szafka i widać, gdzie co stoi.',
+        alt: 'Schemat: szafka górna z dwoma frontami szklanymi w ramie aluminiowej',
+      },
+      uittrekTafel: {
+        name: 'Stół chowany w szafce',
+        text: 'Blat wysuwa się z szafki dolnej i służy jako dodatkowy blat roboczy albo stół śniadaniowy. Potem chowa się z powrotem.',
+        alt: 'Schemat: szafka dolna z blatem wysuwanym na zewnątrz',
+      },
+      afzuigInWerkblad: {
+        name: 'Okiąg w blacie',
+        text: 'Okiąg siedzi obok albo pod płytą, a nie nad głową. Wolny widok i żadnego okapu na drodze.',
+        alt: 'Schemat: płyta z ociągiem w blacie i kanałem w szafce dolnej',
+      },
+      verstelbareHoogte: {
+        name: 'Blat o regulowanej wysokości',
+        text: 'Blat albo szafka górna jedzie w górę i w dół. Wygodne, gdy gotują dwie osoby różnego wzrostu albo ktoś na wózku.',
+        alt: 'Schemat: blat regulowany na wysokość',
+      },
+      draadloosLaden: {
+        name: 'Ładowarka w blacie',
+        text: 'Punkt ładowania pod blatem. Kładziesz telefon w oznaczonym miejscu i się ładuje; nic nie widać.',
+        alt: 'Schemat: blat z bezprzewodowym punktem ładowania i telefonem',
+      },
+      dunWerkblad: {
+        name: 'Cienki blat ze spieku',
+        text: 'Blat 8–12 mm zamiast 3–4 cm. Kuchnia wygląda lżej i bardziej surowo.',
+        alt: 'Schemat: przekrój szafki dolnej z bardzo cienkim blatem',
+      },
+      plintstofzuiger: {
+        name: 'Ssąca listwa w cokole',
+        text: 'Zmiatasz okruchy do otworu w cokole i znikają. Koniec ze szufelką.',
+        alt: 'Schemat: cokół z otworem ssącym, do którego zmiatany jest brud',
+      },
     },
   },
 

@@ -698,6 +698,56 @@ export const nl = {
         text: 'Een blok dat uit het blad omhoogkomt als u het nodig heeft en daarna weer verdwijnt. Geen vaste contactdoos in het zicht.',
         alt: 'Schema: werkblad met een stopcontact dat omhoogkomt',
       },
+      smalleUittrek: {
+        name: 'Smalle uittrekkast',
+        text: 'Een kast van 15 tot 30 cm die helemaal naar buiten komt, voor olie, flessen en kruiden. Past in een restmaat waar anders niets past.',
+        alt: 'Schema: smalle uittrekkast naast een gewone onderkast',
+      },
+      hoekLade: {
+        name: 'Lades in de hoek',
+        text: 'Lades achter een schuin front. De hoek wordt bereikbaar zonder draaiplateau en zonder dat u hoeft te bukken.',
+        alt: 'Schema: hoekkast met een lade achter een schuin front',
+      },
+      verlichting: {
+        name: 'Verlichting in de kast',
+        text: 'Licht onder de bovenkasten, in de lades en in de plint. Het werkblad is goed verlicht en de keuken krijgt ’s avonds een rustige gloed.',
+        alt: 'Schema: keuken met verlichting onder de bovenkast, in een lade en in de plint',
+      },
+      glasFront: {
+        name: 'Glasfront in een aluminium kader',
+        text: 'Een smal aluminium profiel met glas. Lichter dan een dichte kast en u ziet waar iets staat.',
+        alt: 'Schema: bovenkast met twee glasdeuren in een aluminium kader',
+      },
+      uittrekTafel: {
+        name: 'Tafel uit de kast',
+        text: 'Een blad dat uit de onderkast schuift en dienst doet als extra werkruimte of ontbijttafel. Daarna verdwijnt het weer.',
+        alt: 'Schema: onderkast met een blad dat naar buiten schuift',
+      },
+      afzuigInWerkblad: {
+        name: 'Afzuiging in het werkblad',
+        text: 'De afzuiging zit naast of onder de kookplaat in plaats van boven uw hoofd. Vrij zicht en geen kap in de weg.',
+        alt: 'Schema: kookplaat met afzuiging in het werkblad en het kanaal in de onderkast',
+      },
+      verstelbareHoogte: {
+        name: 'Werkblad op verstelbare hoogte',
+        text: 'Het blad of de bovenkast gaat omhoog en omlaag. Prettig als twee mensen van verschillende lengte koken, of bij een rolstoel.',
+        alt: 'Schema: werkblad dat in hoogte wordt versteld',
+      },
+      draadloosLaden: {
+        name: 'Draadloos laden in het blad',
+        text: 'Een laadpunt onder het werkblad. U legt de telefoon op de gemarkeerde plek en hij laadt; er is niets te zien.',
+        alt: 'Schema: werkblad met een draadloos laadpunt en een telefoon erop',
+      },
+      dunWerkblad: {
+        name: 'Dun werkblad in gesinterde steen',
+        text: 'Een blad van 8 tot 12 mm in plaats van 3 tot 4 cm. De keuken oogt lichter en strakker.',
+        alt: 'Schema: doorsnede van een onderkast met een heel dun werkblad',
+      },
+      plintstofzuiger: {
+        name: 'Stofzuigeraansluiting in de plint',
+        text: 'U veegt het vuil naar een opening in de plint en het verdwijnt. Geen blik en stoffer meer nodig.',
+        alt: 'Schema: plint met een zuigopening waar vuil naartoe wordt geveegd',
+      },
     },
   },
 

@@ -692,6 +692,56 @@ export const en: Dictionary = {
         text: 'A block that rises out of the worktop when you need it and disappears again. No fixed socket on show.',
         alt: 'Diagram: worktop with a socket rising out of it',
       },
+      smalleUittrek: {
+        name: 'Narrow pull-out',
+        text: 'A 15 to 30 cm unit that comes right out, for oils, bottles and spices. It fits the leftover width where nothing else would.',
+        alt: 'Diagram: narrow pull-out next to an ordinary base unit',
+      },
+      hoekLade: {
+        name: 'Corner drawers',
+        text: 'Drawers behind a diagonal front. The corner becomes reachable without a carousel and without bending down.',
+        alt: 'Diagram: corner cabinet with a drawer behind a diagonal front',
+      },
+      verlichting: {
+        name: 'Lighting in the cabinets',
+        text: 'Light under the wall units, inside the drawers and in the plinth. The worktop is properly lit and the kitchen gets a quiet glow at night.',
+        alt: 'Diagram: kitchen with lighting under a wall unit, in a drawer and in the plinth',
+      },
+      glasFront: {
+        name: 'Glass front in an aluminium frame',
+        text: 'A slim aluminium profile with glass. Lighter than a solid door, and you can see where things are.',
+        alt: 'Diagram: wall unit with two glass doors in an aluminium frame',
+      },
+      uittrekTafel: {
+        name: 'Table out of the cabinet',
+        text: 'A top that slides out of the base unit as extra work space or a breakfast table, then disappears again.',
+        alt: 'Diagram: base unit with a top that slides outwards',
+      },
+      afzuigInWerkblad: {
+        name: 'Extraction in the worktop',
+        text: 'The extractor sits beside or under the hob instead of above your head. Clear sight lines and no hood in the way.',
+        alt: 'Diagram: hob with downdraft extraction in the worktop and ducting in the base unit',
+      },
+      verstelbareHoogte: {
+        name: 'Height-adjustable worktop',
+        text: 'The worktop or the wall unit moves up and down. Good when two people of different heights cook, or for a wheelchair user.',
+        alt: 'Diagram: worktop being adjusted in height',
+      },
+      draadloosLaden: {
+        name: 'Wireless charging in the worktop',
+        text: 'A charging point under the worktop. You put the phone on the marked spot and it charges; nothing is visible.',
+        alt: 'Diagram: worktop with a wireless charging point and a phone on it',
+      },
+      dunWerkblad: {
+        name: 'Slim sintered-stone worktop',
+        text: 'A worktop of 8 to 12 mm instead of 3 to 4 cm. The kitchen reads lighter and sharper.',
+        alt: 'Diagram: cross-section of a base unit with a very thin worktop',
+      },
+      plintstofzuiger: {
+        name: 'Vacuum inlet in the plinth',
+        text: 'You sweep crumbs towards an opening in the plinth and they disappear. No dustpan needed.',
+        alt: 'Diagram: plinth with a suction opening with dirt being swept into it',
+      },
     },
   },
 

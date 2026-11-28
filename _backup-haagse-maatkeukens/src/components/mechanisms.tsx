@@ -47,6 +47,27 @@ function Carcase({ x = 40, y = 26, w = 150, h = 168 }: { x?: number; y?: number;
   return <rect x={x} y={y} width={w} height={h} fill={FAINT} />;
 }
 
+/** Dimension line with end ticks (horizontal or vertical). */
+function Dim({ x1, y1, x2, y2 }: { x1: number; y1: number; x2: number; y2: number }) {
+  const horizontal = y1 === y2;
+  return (
+    <g style={{ opacity: 0.5 }} strokeWidth={1}>
+      <line x1={x1} y1={y1} x2={x2} y2={y2} />
+      {horizontal ? (
+        <>
+          <line x1={x1} y1={y1 - 5} x2={x1} y2={y1 + 5} />
+          <line x1={x2} y1={y2 - 5} x2={x2} y2={y2 + 5} />
+        </>
+      ) : (
+        <>
+          <line x1={x1 - 5} y1={y1} x2={x1 + 5} y2={y1} />
+          <line x1={x2 - 5} y1={y2} x2={x2 + 5} y2={y2} />
+        </>
+      )}
+    </g>
+  );
+}
+
 type D = { label: string };
 
 /* 01 — blind corner pull-out, seen from above: baskets swing out of the dead corner */
@@ -393,11 +414,219 @@ export function SinkCabinet({ label }: D) {
   );
 }
 
+/* 17 — narrow bottle / spice pull-out (150–300 mm) */
+export function NarrowPullout({ label }: D) {
+  return (
+    <svg {...base} aria-label={label}>
+      <Defs />
+      <Carcase x={34} y={24} w={48} h={172} />
+      <Carcase x={96} y={24} w={128} h={172} />
+      <line x1={96} y1={92} x2={224} y2={92} style={GHOST} />
+      <line x1={96} y1={144} x2={224} y2={144} style={GHOST} />
+      <path d="M238 40 H 286 V 192 H 238" fill={FAINT} />
+      <line x1={286} y1={40} x2={286} y2={192} />
+      <line x1={238} y1={84} x2={286} y2={84} style={SOFT} />
+      <line x1={238} y1={128} x2={286} y2={128} style={SOFT} />
+      {[250, 262, 274].map((x) => (
+        <g key={x} style={SOFT}>
+          <rect x={x - 4} y={54} width={8} height={24} />
+          <line x1={x} y1={54} x2={x} y2={48} />
+        </g>
+      ))}
+      <Arrow d="M86 110 H 60" />
+      <Arrow d="M196 116 H 232" />
+    </svg>
+  );
+}
+
+/* 18 — corner drawers (diagonal front) */
+export function CornerDrawer({ label }: D) {
+  return (
+    <svg {...base} aria-label={label}>
+      <Defs />
+      <path d="M26 30 H 150 V 96 H 294 V 190 H 26 Z" fill={FAINT} />
+      <line x1={150} y1={30} x2={150} y2={96} style={GHOST} />
+      {/* diagonal front across the corner */}
+      <line x1={150} y1={190} x2={294} y2={96} style={SOFT} />
+      {/* drawer pulled out along the diagonal */}
+      <path d="M176 150 L 254 98 L 290 134 L 212 186 Z" />
+      <path d="M190 152 L 252 112" style={SOFT} />
+      <path d="M204 166 L 266 126" style={SOFT} />
+      <Arrow d="M150 124 L 190 150" />
+    </svg>
+  );
+}
+
+/* 19 — integrated lighting: under wall units, inside drawers, in the plinth */
+export function Lighting({ label }: D) {
+  return (
+    <svg {...base} aria-label={label}>
+      <Defs />
+      <Carcase x={40} y={18} w={240} h={70} />
+      <line x1={40} y1={88} x2={280} y2={88} />
+      <g data-nodraw style={{ opacity: 0.8 }}>
+        {[70, 110, 150, 190, 230, 260].map((x) => (
+          <path key={x} d={`M${x} 92 L ${x - 10} 124`} strokeWidth={1} />
+        ))}
+      </g>
+      <rect x={40} y={132} width={240} height={12} fill="rgba(216,195,155,0.12)" />
+      <Carcase x={40} y={144} w={240} h={48} />
+      <path d="M58 158 H 150 V 186 H 58" style={SOFT} />
+      <line x1={58} y1={160} x2={150} y2={160} />
+      <rect x={40} y={192} width={240} height={12} style={SOFT} />
+      <line x1={52} y1={198} x2={268} y2={198} />
+      <Arrow d="M214 158 H 268" />
+    </svg>
+  );
+}
+
+/* 20 — aluminium-framed glass front */
+export function GlassFront({ label }: D) {
+  return (
+    <svg {...base} aria-label={label}>
+      <Defs />
+      <Carcase x={46} y={22} w={228} h={160} />
+      <rect x={58} y={34} width={100} height={136} />
+      <rect x={66} y={42} width={84} height={120} style={SOFT} />
+      <rect x={162} y={34} width={100} height={136} />
+      <rect x={170} y={42} width={84} height={120} style={SOFT} />
+      <line x1={66} y1={86} x2={150} y2={86} style={GHOST} />
+      <line x1={170} y1={86} x2={254} y2={86} style={GHOST} />
+      <line x1={88} y1={60} x2={128} y2={60} style={GHOST} />
+      <circle cx={200} cy={62} r={10} style={GHOST} />
+      <rect x={200} y={108} width={24} height={34} style={GHOST} />
+      <line x1={30} y1={196} x2={290} y2={196} style={SOFT} />
+    </svg>
+  );
+}
+
+/* 21 — hidden pull-out table / extending worktop */
+export function PullOutTable({ label }: D) {
+  return (
+    <svg {...base} aria-label={label}>
+      <Defs />
+      <rect x={34} y={58} width={160} height={12} fill="rgba(216,195,155,0.12)" />
+      <Carcase x={40} y={70} w={148} h={116} />
+      <line x1={40} y1={118} x2={188} y2={118} style={GHOST} />
+      <rect x={176} y={74} width={116} height={10} />
+      <line x1={282} y1={84} x2={282} y2={186} style={SOFT} />
+      <line x1={196} y1={84} x2={196} y2={186} style={SOFT} />
+      <line x1={34} y1={186} x2={294} y2={186} style={SOFT} />
+      <Arrow d="M200 64 H 276" />
+    </svg>
+  );
+}
+
+/* 22 — downdraft extraction at the hob */
+export function Downdraft({ label }: D) {
+  return (
+    <svg {...base} aria-label={label}>
+      <Defs />
+      <rect x={30} y={96} width={260} height={12} fill="rgba(216,195,155,0.12)" />
+      <line x1={66} y1={92} x2={132} y2={92} />
+      <line x1={188} y1={92} x2={254} y2={92} />
+      <rect x={146} y={86} width={28} height={22} />
+      <g data-nodraw style={{ opacity: 0.75 }}>
+        <path d="M108 64 C 112 78, 126 82, 142 90" strokeWidth={1} />
+        <path d="M212 64 C 208 78, 194 82, 178 90" strokeWidth={1} />
+      </g>
+      <path d="M146 108 V 150 H 232 V 184" style={SOFT} />
+      <path d="M174 108 V 136 H 254 V 184" style={SOFT} />
+      <line x1={46} y1={108} x2={46} y2={184} style={SOFT} />
+      <line x1={30} y1={190} x2={290} y2={190} style={SOFT} />
+      <Arrow d="M160 70 V 84" />
+    </svg>
+  );
+}
+
+/* 23 — height-adjustable worktop / wall unit */
+export function AdjustableHeight({ label }: D) {
+  return (
+    <svg {...base} aria-label={label}>
+      <Defs />
+      <rect x={46} y={70} width={200} height={12} fill="rgba(216,195,155,0.12)" />
+      <Carcase x={52} y={82} w={188} h={74} />
+      <line x1={52} y1={118} x2={240} y2={118} style={GHOST} />
+      <rect x={46} y={140} width={200} height={12} style={GHOST} />
+      <line x1={70} y1={156} x2={70} y2={192} style={SOFT} />
+      <line x1={222} y1={156} x2={222} y2={192} style={SOFT} />
+      <line x1={34} y1={192} x2={262} y2={192} style={SOFT} />
+      <Dim x1={272} y1={76} x2={272} y2={146} />
+      <Arrow d="M146 64 V 40" />
+      <Arrow d="M146 158 V 180" />
+    </svg>
+  );
+}
+
+/* 24 — wireless charging in the worktop */
+export function WirelessCharging({ label }: D) {
+  return (
+    <svg {...base} aria-label={label}>
+      <Defs />
+      <rect x={30} y={120} width={260} height={14} fill="rgba(216,195,155,0.12)" />
+      <line x1={30} y1={190} x2={290} y2={190} style={SOFT} />
+      <circle cx={160} cy={127} r={26} style={SOFT} />
+      <circle cx={160} cy={127} r={16} style={GHOST} />
+      <rect x={136} y={46} width={48} height={74} />
+      <line x1={136} y1={60} x2={184} y2={60} style={SOFT} />
+      <line x1={152} y1={112} x2={168} y2={112} style={SOFT} />
+      <g data-nodraw style={{ opacity: 0.8 }}>
+        <path d="M196 108 a 42 42 0 0 1 0 38" strokeWidth={1} />
+        <path d="M210 98 a 58 58 0 0 1 0 58" strokeWidth={1} />
+        <path d="M124 108 a 42 42 0 0 0 0 38" strokeWidth={1} />
+        <path d="M110 98 a 58 58 0 0 0 0 58" strokeWidth={1} />
+      </g>
+      <Arrow d="M160 36 V 20" />
+    </svg>
+  );
+}
+
+/* 25 — ultra-thin worktop in sintered stone */
+export function SlimWorktop({ label }: D) {
+  return (
+    <svg {...base} aria-label={label}>
+      <Defs />
+      <rect x={28} y={70} width={264} height={6} fill="rgba(216,195,155,0.18)" />
+      <Dim x1={300} y1={70} x2={300} y2={76} />
+      <Carcase x={38} y={76} w={244} h={104} />
+      <line x1={160} y1={76} x2={160} y2={180} style={GHOST} />
+      <line x1={38} y1={122} x2={282} y2={122} style={GHOST} />
+      <rect x={44} y={180} width={232} height={14} style={SOFT} />
+      <path d="M96 70 V 46 H 224 V 70" style={GHOST} />
+      <line x1={110} y1={58} x2={210} y2={58} style={GHOST} />
+      <line x1={22} y1={200} x2={298} y2={200} style={SOFT} />
+    </svg>
+  );
+}
+
+/* 26 — vacuum inlet in the plinth */
+export function PlinthVacuum({ label }: D) {
+  return (
+    <svg {...base} aria-label={label}>
+      <Defs />
+      <Carcase x={34} y={28} w={252} h={126} />
+      <line x1={34} y1={82} x2={286} y2={82} style={GHOST} />
+      <line x1={160} y1={28} x2={160} y2={154} style={GHOST} />
+      <rect x={34} y={154} width={252} height={28} style={SOFT} />
+      <rect x={96} y={160} width={60} height={16} />
+      <line x1={106} y1={168} x2={146} y2={168} style={SOFT} />
+      <g data-nodraw style={{ opacity: 0.8 }}>
+        <path d="M170 176 C 196 182, 220 184, 246 182" strokeWidth={1} />
+        <path d="M172 186 C 200 192, 224 193, 250 190" strokeWidth={1} />
+      </g>
+      <line x1={28} y1={196} x2={292} y2={196} style={SOFT} />
+      <Arrow d="M186 168 H 134" />
+    </svg>
+  );
+}
+
 export type DiagramId =
   | 'cornerSwing' | 'cornerCarousel' | 'tallLarder' | 'pullDownWall'
   | 'liftUp' | 'biFold' | 'drawerStack' | 'innerDrawer'
   | 'plinthDrawer' | 'pocketDoor' | 'tambour' | 'wasteSorting'
-  | 'popUpSocket' | 'handleless' | 'organiser' | 'sinkCabinet';
+  | 'popUpSocket' | 'handleless' | 'organiser' | 'sinkCabinet'
+  | 'narrowPullout' | 'cornerDrawer' | 'lighting' | 'glassFront' | 'pullOutTable'
+  | 'downdraft' | 'adjustableHeight' | 'wirelessCharging' | 'slimWorktop' | 'plinthVacuum';
 
 export const DIAGRAMS: Record<DiagramId, (p: D) => React.JSX.Element> = {
   cornerSwing: CornerSwing,
@@ -416,4 +645,14 @@ export const DIAGRAMS: Record<DiagramId, (p: D) => React.JSX.Element> = {
   handleless: Handleless,
   organiser: Organiser,
   sinkCabinet: SinkCabinet,
+  narrowPullout: NarrowPullout,
+  cornerDrawer: CornerDrawer,
+  lighting: Lighting,
+  glassFront: GlassFront,
+  pullOutTable: PullOutTable,
+  downdraft: Downdraft,
+  adjustableHeight: AdjustableHeight,
+  wirelessCharging: WirelessCharging,
+  slimWorktop: SlimWorktop,
+  plinthVacuum: PlinthVacuum,
 };
