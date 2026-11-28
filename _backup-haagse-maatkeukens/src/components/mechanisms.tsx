@@ -620,13 +620,62 @@ export function PlinthVacuum({ label }: D) {
   );
 }
 
+/* 27 — induction hob built invisibly under the worktop */
+export function InvisibleHob({ label }: D) {
+  return (
+    <svg {...base} aria-label={label}>
+      <Defs />
+      <rect x={28} y={88} width={264} height={14} fill="rgba(216,195,155,0.14)" />
+      {/* the heating zones sit under the stone: dashed outlines only */}
+      <g style={GHOST}>
+        <circle cx={108} cy={95} r={26} />
+        <circle cx={196} cy={95} r={26} />
+      </g>
+      {/* two small marks printed on the surface */}
+      <circle cx={108} cy={95} r={3} />
+      <circle cx={196} cy={95} r={3} />
+      {/* pan standing on the bare worktop */}
+      <path d="M150 88 V 60 H 230 V 88" style={SOFT} />
+      <line x1={230} y1={70} x2={254} y2={66} style={SOFT} />
+      <Carcase x={38} y={102} w={244} h={84} />
+      <line x1={160} y1={102} x2={160} y2={186} style={GHOST} />
+      <rect x={44} y={186} width={232} height={14} style={SOFT} />
+      <Dim x1={300} y1={88} x2={300} y2={102} />
+      <line x1={22} y1={204} x2={298} y2={204} style={SOFT} />
+    </svg>
+  );
+}
+
+/* 28 — appliance behind a matching cabinet front */
+export function IntegratedAppliance({ label }: D) {
+  return (
+    <svg {...base} aria-label={label}>
+      <Defs />
+      <Carcase x={40} y={16} w={110} h={188} />
+      <line x1={40} y1={92} x2={150} y2={92} style={GHOST} />
+      <line x1={95} y1={100} x2={95} y2={120} style={SOFT} />
+      {/* the door swung open, with the appliance visible behind it */}
+      <path d="M166 24 L 206 44 V 196 L 166 176 Z" fill={FAINT} />
+      <rect x={216} y={32} width={70} height={168} style={SOFT} />
+      <line x1={216} y1={96} x2={286} y2={96} style={SOFT} />
+      <rect x={228} y={48} width={46} height={34} style={GHOST} />
+      <rect x={228} y={112} width={46} height={44} style={GHOST} />
+      {/* heavy-duty hinge */}
+      <circle cx={214} cy={44} r={4} />
+      <circle cx={214} cy={186} r={4} />
+      <Arrow d="M154 110 C 170 104, 180 96, 192 88" />
+    </svg>
+  );
+}
+
 export type DiagramId =
   | 'cornerSwing' | 'cornerCarousel' | 'tallLarder' | 'pullDownWall'
   | 'liftUp' | 'biFold' | 'drawerStack' | 'innerDrawer'
   | 'plinthDrawer' | 'pocketDoor' | 'tambour' | 'wasteSorting'
   | 'popUpSocket' | 'handleless' | 'organiser' | 'sinkCabinet'
   | 'narrowPullout' | 'cornerDrawer' | 'lighting' | 'glassFront' | 'pullOutTable'
-  | 'downdraft' | 'adjustableHeight' | 'wirelessCharging' | 'slimWorktop' | 'plinthVacuum';
+  | 'downdraft' | 'adjustableHeight' | 'wirelessCharging' | 'slimWorktop' | 'plinthVacuum'
+  | 'invisibleHob' | 'integratedAppliance';
 
 export const DIAGRAMS: Record<DiagramId, (p: D) => React.JSX.Element> = {
   cornerSwing: CornerSwing,
@@ -655,4 +704,6 @@ export const DIAGRAMS: Record<DiagramId, (p: D) => React.JSX.Element> = {
   wirelessCharging: WirelessCharging,
   slimWorktop: SlimWorktop,
   plinthVacuum: PlinthVacuum,
+  invisibleHob: InvisibleHob,
+  integratedAppliance: IntegratedAppliance,
 };

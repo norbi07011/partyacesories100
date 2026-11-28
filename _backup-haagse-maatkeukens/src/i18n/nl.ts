@@ -748,6 +748,16 @@ export const nl = {
         text: 'U veegt het vuil naar een opening in de plint en het verdwijnt. Geen blik en stoffer meer nodig.',
         alt: 'Schema: plint met een zuigopening waar vuil naartoe wordt geveegd',
       },
+      onzichtbareKookplaat: {
+        name: 'Kookplaat onder het blad',
+        text: 'De inductie zit onder de steen. U ziet alleen twee markeringen; als er niet gekookt wordt, is het gewoon werkblad.',
+        alt: 'Schema: werkblad met de kookzones onzichtbaar eronder',
+      },
+      apparatuurAchterFront: {
+        name: 'Apparatuur achter een eigen front',
+        text: 'Koelkast, vriezer of vaatwasser krijgt hetzelfde front als de kasten ernaast. De keuken blijft één doorlopend vlak.',
+        alt: 'Schema: hoge kast met een apparaat achter een opengedraaid front',
+      },
     },
   },
 

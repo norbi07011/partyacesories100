@@ -742,6 +742,16 @@ export const pl: Dictionary = {
         text: 'Zmiatasz okruchy do otworu w cokole i znikają. Koniec ze szufelką.',
         alt: 'Schemat: cokół z otworem ssącym, do którego zmiatany jest brud',
       },
+      onzichtbareKookplaat: {
+        name: 'Płyta pod blatem',
+        text: 'Indukcja siedzi pod kamieniem. Widać tylko dwa oznaczenia; kiedy nie gotujesz, to zwykły blat.',
+        alt: 'Schemat: blat z polami grzewczymi ukrytymi pod spodem',
+      },
+      apparatuurAchterFront: {
+        name: 'Sprzęt za frontem meblowym',
+        text: 'Lodówka, zamrażarka albo zmywarka dostaje ten sam front co sąsiednie szafki. Kuchnia zostaje jedną ciągłą płaszczyzną.',
+        alt: 'Schemat: wysoka szafka ze sprzętem za otwartym frontem',
+      },
     },
   },
 

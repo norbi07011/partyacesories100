@@ -742,6 +742,16 @@ export const en: Dictionary = {
         text: 'You sweep crumbs towards an opening in the plinth and they disappear. No dustpan needed.',
         alt: 'Diagram: plinth with a suction opening with dirt being swept into it',
       },
+      onzichtbareKookplaat: {
+        name: 'Hob under the worktop',
+        text: 'The induction sits under the stone. You see only two markings; when nobody is cooking it is simply worktop.',
+        alt: 'Diagram: worktop with the cooking zones hidden underneath',
+      },
+      apparatuurAchterFront: {
+        name: 'Appliances behind a matching front',
+        text: 'Fridge, freezer or dishwasher gets the same front as the cabinets beside it. The kitchen stays one continuous surface.',
+        alt: 'Diagram: tall unit with an appliance behind an opened front',
+      },
     },
   },
 

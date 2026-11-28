@@ -92,4 +92,39 @@ Z badań wychodzą trzy poziomy trudności (to ocena badaczy, nie dane producent
 
 Do materiałów marketingowych najlepiej nadają się te z widocznym ruchem: iMove i VS TOP Down (340 mm zjazdu), AVENTOS HF, podświetlenie Häfele Loox 5. Uwaga z badań: sprzedawcy ostrzegają, że pustą windę do szafki górnej ciągnie się z wyraźnym oporem, więc na filmie musi być widoczna ręka, która ją prowadzi.
 
-Pełne notatki z czterech wątków: `research_notes/Mechanizmy kuchenne/`.
+## Nowości 2025–2026 dopisane do katalogu
+
+Z osobnego wątku badawczego (ok. 70 pozycji). Na stronie są te, które pasują do istniejących kart.
+
+| System | Co to jest |
+|---|---|
+| Blum AVENTOS top (HF/HS/HL/HK top) | nowa generacja podnośników klapowych, 2025 |
+| Blum PLICOBOX | składana szafka dolna montowana bez narzędzi; nagroda interzum 2025 Best of the Best |
+| Blum SERVO-DRIVE flex (aktualizacja 2025) | trzy czasy przytrzymania (2,5 / 4 / 8 s), nowy napęd do drzwi lodówek od 1700 mm |
+| Salice Exedra2 | drzwi chowane w szafce z napędem, bez widocznych prowadnic; interzum 2025 Best of the Best |
+| Kesseböhmer FREEslim | podnośnik o grubości 8 mm, reklamowany jako najcieńszy na świecie |
+| Kesseböhmer Ventara | nowy narożnik wysuwany |
+| Kesseböhmer ergoAGENT base / mono | blat regulowany elektrycznie: siła 1000 kg, 10 mm/s, skok 200 mm; mono 40 kg / 450 mm |
+| Hettich Avosys | cienki zawias do frontów szklanych i lustrzanych, wejście na rynek koniec 2025 |
+| Hettich Evisys | zawias prowadzący do lodówki, drzwi do 80 kg |
+| Hettich AvanTech YOU Illumination | podświetlenie boku szuflady ze zmianą koloru |
+| Vauth-Sagel VS TAL Gate Pro, VS Gate Rack | nowe cargo do słupków; interzum 2025 |
+| Häfele Slido F-Flush57, Free Slim | nowe systemy drzwi i klap |
+| TPB Tech × Neolith 6 mm, InvisaCook × Caesarstone | indukcja ukryta pod kamiennym blatem |
+| FreePower × Cosentino | ładowanie bezprzewodowe w blacie, 3 × 15 W |
+| Miele okapy w blacie | pokazane na IFA 2025, w sprzedaży od kwietnia 2026 |
+| Pfleiderer płyty niskoemisyjne | 125 i 157 kg CO₂e/m³, czyli 27% i 38% poniżej średniej niemieckiej |
+
+**Nie publikujemy:** „Hettich Vitrass" — nazwa nie istnieje w żadnym źródle. Nie potwierdzono też żadnej nowości Grassa ani Novy'ego z lat 2025–2026, mimo że Novy to marka holenderska i naturalny partner. Interzum odbywa się co dwa lata, więc „nowości interzum 2026" nie ma.
+
+## Zdjęcia producentów: co wolno
+
+Jedyny producent z jasno opisanym ograniczeniem to **Häfele**: dostęp do portalu partnerskiego jest „do wsparcia reklamowego produktów Häfele", a „wszelkie dalsze wykorzystanie jest wyłączone".
+
+**Hettich** pisze, że biblioteka mediów jest bezpłatna i że firma „z zadowoleniem przyjmuje linkowanie do tych plików ze stron sklepów dealerów" — czyli zgoda na linkowanie, co prawnie nie jest tym samym co kopiowanie i hostowanie u siebie.
+
+**Blum** ma bibliotekę mediów (ponad 17 000 plików), ale jej warunków użycia nie znaleziono. **Salice** stwierdza wprost, że całość treści serwisu, w tym zdjęcia i broszury, jest chroniona prawem autorskim. Dla Vauth-Sagel, Grass, REHAU i Naber nie znaleziono żadnych warunków.
+
+**Wniosek:** bez umowy partnerskiej nie wolno zakładać, że można użyć czyjegoś zdjęcia. Jedyna firma z polskich producentów, która deklaruje przekazywanie partnerom zdjęć, filmów i wzorników, to **Stolkar** — ale jako element pakietu dla partnera handlowego, bez opublikowanej licencji.
+
+Pełne notatki: `research_notes/Mechanizmy kuchenne/`.
