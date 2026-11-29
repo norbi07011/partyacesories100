@@ -24,6 +24,7 @@ Problem jest taki, że te pliki siedzą na **gałęzi `ccr-dfb788a5-wm7eqj`**, a
 | R4 | 28.11.2026 | `Mechanizmy kuchenne katalog.md` | 190 nazw systemów, wymiary i udźwigi, błędne nazwy, nowości 2025–2026, sprawa zdjęć | **AKTUALNY** |
 | R5 | 28.11.2026 | `Plan rozbudowy strony i marketingu.md` | Stan projektu, czego nie ustaliliśmy, plan strony w 5 etapach, plan marketingowy, co blokuje start | **AKTUALNY** — zaczynaj od tego |
 | R6 | 28.11.2026 | `Linki do systemow na stronie.md` | Linki do 69 systemów, które są na stronie, plus strony główne 21 producentów | **AKTUALNY** — do sprawdzenia przed użyciem |
+| R7 | 29.11.2026 | `Porownanie cen MAGUBO i polskie fabryki.md` | Ceny MAGUBO (euro, detal) a ceny polskich fabryk (zł, korpusy); przeliczenie kuchni 4 m i szafy; kto w ogóle podaje ceny | **AKTUALNY** |
 
 ### Co czytać w jakiej kolejności
 
