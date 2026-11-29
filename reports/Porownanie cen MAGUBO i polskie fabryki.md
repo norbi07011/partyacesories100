@@ -1,8 +1,73 @@
 # Porównanie cen: MAGUBO a polskie fabryki
 
-**Raport R7 · 29.11.2026 · status: aktualny**
+**Raport R7 · 29.11.2026 · status: SKORYGOWANY 29.11.2026 — patrz sekcja 0**
 
 Odpowiedź na pytanie: *czy MAGUBO ma wyższe ceny, bo podaje je w euro? Jakie ceny mają inne nasze fabryki — takie same, czy jest różnica?*
+
+---
+
+## 0. SPROSTOWANIE — dwa błędy w pierwotnej wersji tego raportu
+
+Dalsza część raportu została napisana na niepełnych danych. Dwie rzeczy napisałem **błędnie**. Sprawdziłem je ponownie i potwierdzam poprawki:
+
+### Błąd 1 — „4stol nie ma cen w euro". **Ma.**
+
+Testowałem przełącznik **języka** (`/gb/`) i stwierdziłem, że ceny zostają w złotych. To była zła metoda: u 4stol waluta przełącza się **niezależnie od języka**, osobnym parametrem. Po właściwym przełączeniu:
+
+| | zł | € |
+|---|---|---|
+| szafka z szufladą i 1 frontem | 297,52 | **70,10** |
+| szafka z szufladą i 2 frontami | 369,94 | **87,16** |
+
+Kurs, którego używa 4stol: **~4,245 zł/€** — czyli korzystniejszy niż 4,40, które przyjąłem w przeliczeniach w sekcji 5. Wszystkie kwoty w euro w dalszej części raportu są z tego powodu **nieco zawyżone** (o ok. 3,5%). Kierunek wniosków się nie zmienia, ale przy realnej wycenie bierz 4,245.
+
+Dla nas to dobra wiadomość: **4stol poda nam cenę w euro od razu**, bez przeliczania i bez ryzyka kursowego po naszej stronie.
+
+### Błąd 2 — „KAM nie publikuje żadnych cen". **Publikuje pełny cennik.**
+
+Szukałem cen w kodzie strony głównej i nic nie znalazłem. Cennik jest w osobnym PDF-ie, do którego nie ma linku tam, gdzie szukałem:
+
+**`https://www.meblekam.pl/assets/pdf/nowy%20cennik%20kammono_pln_v4_kwiecie%C5%84_2026.pdf`**
+— 65 stron, 4,2 MB, wersja V4/2026, ważny od 13.04.2026. Pobrałem i przeczytałem.
+
+I najważniejsze — **nagłówek cennika, cytat dosłowny**:
+
+> „Ceny szafek obejmują: korpusy z półkami, fronty, zawiasy puszkowe, szuflady, podnośniki gazowe, uchwyty oraz nóżki."
+
+To jest **inna baza ceny niż u 4stol** i dlatego porównanie wprost jest mylące. KAM podaje cenę **kompletnej szafki** — z frontem, zawiasami, szufladami, podnośnikami gazowymi, **uchwytami i nóżkami**. Cennik ma **9 grup cenowych** (różne wykończenia frontu); poniżej grupa najtańsza:
+
+| KAM, grupa I | zł brutto | zawiera |
+|---|---|---|
+| D60 — szafka dolna 60 cm | **305** | korpus, front, zawiasy, uchwyty, nóżki |
+| D70 | **341** | to samo |
+| D80 | **341** | to samo |
+
+Dla porównania 4stol: szafka dolna z jednym frontem 232 zł, z dwoma frontami 272 zł.
+
+Czyli **KAM w najtańszej grupie jest ok. 15–30% droższy od 4stol, ale ma w cenie uchwyty i nóżki**, których u 4stol prawdopodobnie nie ma (nie udało się tego potwierdzić, patrz niżej). W wyższych grupach cenowych KAM idzie na 440–531 zł i wtedy różnica rośnie wyraźnie.
+
+### Co z tego wynika dla wniosków raportu
+
+Sekcja 2 („kto publikuje ceny") jest **nieaktualna**. Poprawiona wersja:
+
+| Firma | Ceny publiczne? | Gdzie |
+|---|---|---|
+| MAGUBO | tak, € | poradniki na stronie |
+| **4stol** | tak, **zł ORAZ €** | sklep online, przełącznik waluty |
+| **KAM** | **tak, zł brutto** | PDF, 65 stron, 9 grup cenowych |
+| **Euro-Stol** | **tak, zł netto za m²** | cennik frontów PDF |
+| Stolkar | nie | — |
+| Dagana | nie | — |
+
+Czyli ceny publiczne mają **cztery firmy, nie jedna**. Główny wniosek raportu — że MAGUBO nie jest droższe z powodu euro, a dlatego, że podaje cenę detaliczną gotowego produktu — **pozostaje w mocy i nie zmienia się**.
+
+### Czego nadal nie wiem
+
+- **Czy u 4stol w cenie są uchwyty i nóżki.** Bez tego porównanie z KAM nie jest uczciwe w żadną stronę. Opcje na kartach produktów ładują się JavaScriptem — potrzebna przeglądarka.
+- **Jakie okucie jest w cenie podstawowej u którejkolwiek firmy.** Jedyna poszlaka: u 4stol szafka z Blum AVENTOS HF kosztuje 498 zł przy 319 zł za zwykłą klapową, czyli Blum to dopłata ~178 zł.
+- **Cen szafek górnych i słupków u KAM** — cennik ma je w tabelach wielokolumnowych, których nie odczytałem bezpiecznie. Nie wpisuję zgadniętych liczb. Wymaga wzrokowego przejrzenia PDF-a.
+- **Cenników hurtowych i rabatów — u nikogo.** To nadal wymaga maili.
+
 
 ---
 
@@ -24,10 +89,10 @@ Druga rzecz, którą trzeba powiedzieć wprost: **tylko jedna z naszych fabryk p
 | **4stol** (4stol.pl) | **Tak**, w złotych, sklep online | Cennik ~60 korpusów, blatów, formatek, cokołów |
 | **Dagana** | Nie | Zero cen na stronie, też na `/cennik/` |
 | **Stolkar** | Nie | Zero cen |
-| **Meble KAM** | Nie | Zero cen (jedyna liczba na stronie to „80", bez kontekstu) |
-| **Euro-Stol** | Do sprawdzenia | Mają PDF-y, jeszcze nie pobrane |
+| **Meble KAM** | ~~Nie~~ **TAK — patrz sekcja 0** | ~~Zero cen~~ **Pełny cennik PDF, 65 stron, 9 grup cenowych** |
+| **Euro-Stol** | **TAK — patrz sekcja 0** | Cennik frontów netto zł/m², PDF z 01.02.2026 |
 
-Uwaga techniczna: 4stol ma przełącznik na wersję angielską (`/gb/`), ale **ceny zostają w złotych** — nie ma u nich cennika w euro. Czyli „ta sama szafka drożej w euro" u nich nie istnieje. Problem, o który pytałeś, dotyczy tylko MAGUBO, i jak niżej — to nie kwestia waluty.
+~~Uwaga techniczna: 4stol ma przełącznik na wersję angielską, ale ceny zostają w złotych.~~ **BŁĄD — poprawione w sekcji 0: 4stol MA ceny w euro, kurs ~4,245 zł/€.** Natomiast te same ceny w euro to prosty przelicznik, nie wyższy cennik — czyli „ta sama szafka drożej w euro" faktycznie u nich nie istnieje. Problem, o który pytałeś, dotyczy tylko MAGUBO, i to nie kwestia waluty.
 
 ---
 
