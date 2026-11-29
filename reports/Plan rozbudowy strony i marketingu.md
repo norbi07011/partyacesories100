@@ -41,7 +41,7 @@ To są trzy realne dziury. Żadnej nie da się zamknąć ode mnie.
 | Zadanie | Kto | Dlaczego |
 |---|---|---|
 | Repozytorium i wrzucenie strony | Ty zakładasz, ja wrzucam | bez tego praca ginie |
-| Domena, np. haagsemaatkeukens.nl | Ty | potrzebna do Google i do e-maili |
+| Domena — **przeniesiona na koniec, patrz sekcja 6** | Ty | potrzebna do Google i do e-maili |
 | Dane firmy: KvK, BTW, adres, telefon, e-mail | Ty | strona ma zaślepki, w stopce widnieje „dane firmy wkrótce" |
 | Publikacja na Netlify | ja | darmowy hosting, działa od ręki |
 | Formularz wysyłający e-mail | ja | dziś otwiera program pocztowy klienta, co gubi część zapytań |
@@ -118,3 +118,14 @@ Jedna uwaga techniczna z badań, ważna przy nagrywaniu: sprzedawcy ostrzegają,
 3. **Dane firmy.** KvK, BTW, telefon, e-mail, adres.
 4. **Pierwsza realizacja.** Bez zdjęć i opinii reklama nie ma czego pokazać.
 5. **Rozmowa z doradcą podatkowym.** VAT przy sprzedaży z montażem w Holandii, forma firmy dla czterech wspólników.
+
+## 6. Domena — na sam koniec (decyzja z 29.11.2026)
+
+**Decyzja właściciela:** domenę kupujemy dopiero wtedy, gdy strona będzie skończona. Do tego czasu rozbudowujemy stronę i pokazujemy ją jako podgląd w przeglądarce, bez własnego adresu.
+
+Co to oznacza w praktyce:
+- Domena nie blokuje rozbudowy strony ani konfiguratora.
+- **Domena blokuje maile do fabryk**, bo w każdym jest link do strony. Jeśli maile mają wyjść wcześniej, trzeba wrócić do tej decyzji albo wysłać je z linkiem do podglądu.
+- Przy zakupie podmienić `example.com` w trzech miejscach: `src/content/company.ts` (`siteUrl`), `public/sitemap.xml`, `public/robots.txt`, a także sprawdzić `index.html`.
+- Kandydat roboczy: `haagsemaatkeukens.nl` — **dostępność nie sprawdzona**, a nazwa firmy też nie jest jeszcze ustalona.
+
