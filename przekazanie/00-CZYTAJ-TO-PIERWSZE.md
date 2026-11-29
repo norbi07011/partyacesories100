@@ -7,6 +7,7 @@ Trzy pliki, w tej kolejności:
 | **`02-PROMPT-SYSTEMOWY.md`** | **Najpierw.** Utwórz w Claude **projekt** (nie zwykłą rozmowę). Skopiuj treść między „=== START ===" i „=== KONIEC ===" do pola z instrukcjami projektu. |
 | **`01-PROMPT-STARTOWY.md`** | **Potem.** Wklej jako pierwszą wiadomość w tym projekcie. To brief: kim jesteśmy, co jest zrobione, co przejmuje. |
 | `03-CO-JESZCZE-SUGERUJE.md` | Lista rzeczy, które warto rozważyć. Claude ma Cię o nie zapytać, a nie robić z automatu. |
+| `04-ZASADY-ROZSZERZONE.md` | Szczegóły zasad pracy. Claude czyta **raz**, na starcie — nie wchodzi do promptu systemowego, bo jest za długie. |
 
 ## Dlaczego w tej kolejności
 
