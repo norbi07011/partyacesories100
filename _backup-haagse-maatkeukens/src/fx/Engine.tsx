@@ -3,6 +3,7 @@ import { flushSync } from 'react-dom';
 import { useLocation, useNavigate } from 'react-router-dom';
 import Lenis from 'lenis';
 import { gsap, ScrollTrigger, scrollState, reducedMotion, scrollToTop, currentScroll } from './core';
+import { preloadRoute } from '../routes';
 
 /* ───────────── Smooth scroll (Lenis), off when the user prefers reduced motion ───────────── */
 
@@ -108,7 +109,8 @@ export function PageTransitions() {
         else window.scrollTo({ top: 0, behavior: reducedMotion() ? 'auto' : 'smooth' });
         return;
       }
-      runTransition(() => navigate(href));
+      // Load the page chunk first so the View Transition captures the real page, not a fallback.
+      void preloadRoute(href).then(() => runTransition(() => navigate(href)));
     };
     document.addEventListener('click', onClick, true);
     return () => document.removeEventListener('click', onClick, true);

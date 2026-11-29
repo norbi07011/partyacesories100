@@ -1,6 +1,5 @@
 import { Fragment, useId, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { ArrowRight, ArrowUpRight, Check, Minus, Plus } from 'lucide-react';
 import { useI18n } from '../i18n';
 import { Reveal } from '../fx/Reveal';
@@ -216,7 +215,6 @@ export function MaterialGrid({ ids }: { ids: MaterialId[] }) {
 
 export function FaqList({ items }: { items: { q: string; a: string }[] }) {
   const [open, setOpen] = useState<number | null>(0);
-  const reduce = useReducedMotion();
   const uid = useId();
   return (
     <div className="border-t border-amber-200/20">
@@ -243,22 +241,18 @@ export function FaqList({ items }: { items: { q: string; a: string }[] }) {
                 </span>
               </button>
             </h3>
-            <AnimatePresence initial={false}>
-              {isOpen && (
-                <motion.div
-                  id={panelId}
-                  role="region"
-                  aria-labelledby={buttonId}
-                  initial={reduce ? false : { height: 0, opacity: 0 }}
-                  animate={{ height: 'auto', opacity: 1 }}
-                  exit={reduce ? { opacity: 0 } : { height: 0, opacity: 0 }}
-                  transition={{ duration: reduce ? 0 : 0.5, ease: [0.16, 1, 0.3, 1] }}
-                  className="overflow-hidden"
-                >
-                  <p className="pb-8 md:pb-10 pr-12 md:pr-24 max-w-3xl text-base md:text-lg leading-relaxed text-white/70">{item.a}</p>
-                </motion.div>
-              )}
-            </AnimatePresence>
+            {/* Height animates via grid rows 0fr→1fr; the global reduced-motion rule turns the transition off. */}
+            <div
+              id={panelId}
+              role="region"
+              aria-labelledby={buttonId}
+              inert={!isOpen}
+              className={`grid transition-[grid-template-rows,opacity] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}
+            >
+              <div className="overflow-hidden">
+                <p className="pb-8 md:pb-10 pr-12 md:pr-24 max-w-3xl text-base md:text-lg leading-relaxed text-white/70">{item.a}</p>
+              </div>
+            </div>
           </div>
         );
       })}

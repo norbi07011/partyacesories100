@@ -1,11 +1,10 @@
-import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { company, hasPlaceholders, mailtoHref, phoneHref } from '../content/company';
 import { LANGS, LANG_NAMES, useI18n } from '../i18n';
 import { PageTransitions, ScrollProgress, SmoothScroll } from '../fx/Engine';
-import { currentScroll, lockScroll } from '../fx/core';
+import { currentScroll, gsap, lockScroll, reducedMotion } from '../fx/core';
 import { JsonLd } from './Seo';
 
 /* ───────────── Brand mark ───────────── */
@@ -57,10 +56,11 @@ export function LanguageSwitcher({ className = '' }: { className?: string }) {
 function Header() {
   const { t } = useI18n();
   const location = useLocation();
-  const reduce = useReducedMotion();
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
   const [open, setOpen] = useState(false);
+  // Stays true while the closing fade runs, so the overlay can animate out before it unmounts.
+  const [closing, setClosing] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
   const overlay = useRef<HTMLDivElement>(null);
 
@@ -79,9 +79,39 @@ function Header() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  const closeMenu = () => {
+    if (open) setClosing(true);
+    setOpen(false);
+  };
+
+  // Fade the overlay in/out and stagger the links in (GSAP; instant with reduced motion).
+  useLayoutEffect(() => {
+    const el = overlay.current;
+    if (!el) return;
+    const reduce = reducedMotion();
+    gsap.killTweensOf(el);
+    if (open) {
+      const ctx = gsap.context(() => {
+        gsap.fromTo(el, { opacity: 0 }, { opacity: 1, duration: reduce ? 0 : 0.35 });
+        if (!reduce) {
+          gsap.fromTo(
+            '[data-menu-item]',
+            { opacity: 0, y: 16 },
+            { opacity: 1, y: 0, duration: 0.6, ease: 'expo.out', delay: 0.08, stagger: 0.045 },
+          );
+        }
+      }, el);
+      return () => ctx.revert();
+    }
+    if (closing) {
+      gsap.to(el, { opacity: 0, duration: reduce ? 0 : 0.35, onComplete: () => setClosing(false) });
+    }
+  }, [open, closing]);
+
   // Close the menu on navigation.
   useEffect(() => {
-    setOpen(false);
+    closeMenu();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [location.pathname, location.search]);
 
   // Lock scroll, close on Escape and keep Tab inside the open menu.
@@ -94,7 +124,7 @@ function Header() {
       );
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
-        setOpen(false);
+        closeMenu();
         menuButton.current?.focus();
         return;
       }
@@ -173,7 +203,7 @@ function Header() {
           <button
             ref={menuButton}
             type="button"
-            onClick={() => setOpen((v) => !v)}
+            onClick={() => (open ? closeMenu() : setOpen(true))}
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? t.common.menuClose : t.common.menuOpen}
@@ -184,30 +214,23 @@ function Header() {
         </div>
       </header>
 
-      <AnimatePresence>
-        {open && (
-          <motion.div
+      {(open || closing) && (
+          <div
             ref={overlay}
             id="mobile-menu"
             role="dialog"
             aria-modal="true"
             aria-label={t.common.menu}
             data-lenis-prevent
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: reduce ? 0 : 0.35 }}
             className="xl:hidden fixed inset-0 z-[45] overflow-y-auto bg-black/[0.97] backdrop-blur-xl"
           >
             <div className="hm-container flex min-h-full flex-col pt-28 pb-10">
               <nav aria-label={t.common.mainNav}>
                 <ul className="border-t border-amber-200/15">
                   {[{ href: '/', label: t.nav.home }, ...links].map((link, i) => (
-                    <motion.li
+                    <li
                       key={link.href}
-                      initial={reduce ? false : { opacity: 0, y: 16 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: reduce ? 0 : 0.08 + i * 0.045, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+                      data-menu-item
                       className="border-b border-amber-200/15"
                     >
                       <Link
@@ -220,7 +243,7 @@ function Header() {
                         </span>
                         {link.label}
                       </Link>
-                    </motion.li>
+                    </li>
                   ))}
                 </ul>
               </nav>
@@ -234,9 +257,8 @@ function Header() {
                 <LanguageSwitcher className="-ml-2" />
               </div>
             </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+          </div>
+      )}
     </>
   );
 }

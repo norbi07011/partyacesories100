@@ -7,4 +7,17 @@ import { defineConfig } from 'vite';
 export default defineConfig({
   base: process.env.VITE_PREVIEW ? './' : '/',
   plugins: [react(), tailwindcss()],
+  build: {
+    rollupOptions: {
+      output: {
+        // Libraries change far less often than our code: separate chunks stay cached across deploys.
+        manualChunks(id) {
+          if (!id.includes('node_modules')) return undefined;
+          if (/node_modules\/(react|react-dom|scheduler|react-router|react-router-dom)\//.test(id)) return 'vendor-react';
+          if (/node_modules\/(gsap|lenis)\//.test(id)) return 'vendor-motion';
+          return 'vendor';
+        },
+      },
+    },
+  },
 });

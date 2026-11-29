@@ -1,14 +1,19 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { pricing } from '../content/pricing';
 import { nl, type Dictionary } from './nl';
-import { pl } from './pl';
-import { en } from './en';
 
 export type Lang = 'nl' | 'pl' | 'en';
 export const LANGS: readonly Lang[] = ['nl', 'pl', 'en'];
 export const LANG_NAMES: Record<Lang, string> = { nl: 'Nederlands', pl: 'Polski', en: 'English' };
 
-const DICTS: Record<Lang, Dictionary> = { nl, pl, en };
+/*
+ * Dutch (the default and the SEO language) ships in the main bundle; Polish and
+ * English are separate chunks, fetched the first time someone needs them.
+ */
+const LOADERS: Record<Exclude<Lang, 'nl'>, () => Promise<Dictionary>> = {
+  pl: () => import('./pl').then((m) => m.pl),
+  en: () => import('./en').then((m) => m.en),
+};
 const LOCALES: Record<Lang, string> = { nl: 'nl-NL', pl: 'pl-PL', en: 'en-GB' };
 const STORAGE_KEY = 'hm-lang';
 
@@ -53,17 +58,39 @@ const Ctx = createContext<I18n | undefined>(undefined);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [lang, setLang] = useState<Lang>(readStoredLang);
+  const [dicts, setDicts] = useState<Partial<Record<Lang, Dictionary>>>({ nl });
+  // While a language chunk loads, keep showing the last language that is ready (no flash of empty text).
+  const [shown, setShown] = useState<Lang>('nl');
 
   useEffect(() => {
-    document.documentElement.lang = lang;
+    if (dicts[lang]) {
+      setShown(lang);
+      return;
+    }
+    let alive = true;
+    LOADERS[lang as Exclude<Lang, 'nl'>]()
+      .then((d) => alive && setDicts((prev) => ({ ...prev, [lang]: d })))
+      .catch(() => alive && setLang('nl'));
+    return () => {
+      alive = false;
+    };
+  }, [lang, dicts]);
+
+  useEffect(() => {
+    document.documentElement.lang = shown;
     try {
       localStorage.setItem(STORAGE_KEY, lang);
     } catch {
       /* ignore */
     }
-  }, [lang]);
+  }, [shown]);
+
+  // A visitor whose saved language is not Dutch waits for that chunk instead of seeing Dutch first.
+  const firstPaintPending = useRef(lang !== 'nl');
+  if (firstPaintPending.current && shown === lang) firstPaintPending.current = false;
 
   const value = useMemo<I18n>(() => {
+    const lang = shown;
     const locale = LOCALES[lang];
     const moneyFmt = new Intl.NumberFormat(locale, {
       style: 'currency',
@@ -82,13 +109,14 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     return {
       lang,
       setLang,
-      t: deepFill(DICTS[lang], vars),
+      t: deepFill(dicts[lang] ?? nl, vars),
       locale,
       money,
       num: (v: number) => numFmt.format(v),
     };
-  }, [lang]);
+  }, [shown, dicts]);
 
+  if (firstPaintPending.current) return null;
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 
