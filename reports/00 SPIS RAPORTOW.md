@@ -26,6 +26,7 @@ Problem jest taki, że te pliki siedzą na **gałęzi `ccr-dfb788a5-wm7eqj`**, a
 | R6 | 28.11.2026 | `Linki do systemow na stronie.md` | Linki do 69 systemów, które są na stronie, plus strony główne 21 producentów | **AKTUALNY** — do sprawdzenia przed użyciem |
 | R7 | 29.11.2026 | `Porownanie cen MAGUBO i polskie fabryki.md` | Ceny MAGUBO (euro, detal) a ceny polskich fabryk (zł, korpusy); przeliczenie kuchni 4 m i szafy; kto w ogóle podaje ceny | **AKTUALNY** |
 | R8 | 29.11.2026 | `R8 Analiza strony i plan konfiguratora.md` | Chirurgiczna analiza strony (błędy, braki, co jest dobre), architektura konfiguratora „wybierz kuchnię + funkcje", zadania dla Claude Code na komputerze, lista skilli | **AKTUALNY** — dokument roboczy, zaczynaj od tego |
+| R9 | 29.11.2026 | `R9 Specyfikacja produkcji pod rynek holenderski.md` | Blat w NL 90–92 cm (nie 86 jak w PL) → cokoły 15 cm; wymiary szafek górnych, sufity, zasób mieszkaniowy Hagi, gaz, 8 modeli do konfiguratora, lista kontrolna do fabryki | **AKTUALNY** — ale wszystkie dane [SE], niezweryfikowane u źródła |
 
 ### Co czytać w jakiej kolejności
 
