@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO: vervang example.com door de echte domeinnaam (zie src/content/company.ts) -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.example.com/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.example.com/keukens</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.example.com/kasten</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.example.com/oplossingen</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.example.com/systemen</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.example.com/pakketten</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.example.com/werkwijze</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.example.com/offerte</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.example.com/faq</loc>
+    <priority>0.6</priority>
+  </url>
+</urlset>
