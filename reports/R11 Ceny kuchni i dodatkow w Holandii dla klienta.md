@@ -30,7 +30,7 @@ Wszystkie ceny to **brutto, z 21% BTW**, chyba że napisano inaczej.
 | Przełożenie rur i gniazdek | 150 – 500 € | Slimster [SE] |
 | Stawka montera ZZP | ok. 45 €/h netto | mijnzzp.nl [SE] |
 
-Rozjazd 450–1 000 € kontra 1 000–2 500 € wynika z zakresu: niższa kwota to samo skręcenie i ustawienie, wyższa obejmuje podłączenie AGD, wody i prądu.
+Rozjazd 450–1 000 € kontra 1 000–2 500 € **najpewniej** wynika z zakresu: Homedeal pisze wprost, że jego kwota obejmuje instalację z podłączeniem wody i prądu, a Werkspot liczy bez samej kuchni. To nasza interpretacja [EST], nie ustalenie.
 
 ---
 
